@@ -1,1 +1,4 @@
 hola mundo
+hola mundo de platinium
+git status
+crate add
